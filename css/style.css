@@ -4,7 +4,7 @@
   --cream-2: #efece4;
   --navy: #0b1f3a;
   --navy-2: #13294a;
-  --gold: #8a6d3b;
+  --gold: #7a5f30;
   --gold-light: #c9a96a; /* or sur fond marine uniquement */
   --text: #1c2433;
   --muted: #55617a;
@@ -249,7 +249,7 @@ h3 { font-size: 1.25rem; }
 }
 
 /* ===== Contenu réel : photos, temps forts, légendes ===== */
-.stat strong { font-size: clamp(1.5rem, 2.6vw, 2.25rem); white-space: nowrap; }
+.stat strong { font-size: clamp(1.4rem, 2.2vw, 2rem); white-space: nowrap; }
 .stat span { display: block; max-width: 220px; margin: .25rem auto 0; line-height: 1.4; }
 
 .about__img { margin-top: 1.5rem; width: 100%; max-width: 340px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; border-radius: var(--radius); box-shadow: 0 20px 45px rgba(13,19,33,.18); }
