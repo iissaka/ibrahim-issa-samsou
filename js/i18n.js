@@ -53,6 +53,8 @@ const I18N = {
     "form.o1": "Invitation à une compétition", "form.o2": "Séminaire / formation",
     "form.o3": "Média / interview", "form.o4": "Autre",
     "form.send": "Envoyer", "form.hint": "Le message s'ouvre dans votre logiciel de messagerie.",
+    "quote.text": "« Chaque décision est prise selon le règlement, sans exception. La sécurité et la dignité des athlètes avant tout. »",
+    "quote.sign": "— L'engagement de l'arbitre",
     "footer.role": "Arbitre International de Taekwondo",
     "ph.year": "[Année]", "ph.comp": "[Nom du tournoi]", "ph.place": "[Ville, Pays] · [Année]",
     "ph.role": "[À COMPLÉTER] Rôle : arbitre central / juge / IVR."
@@ -107,6 +109,8 @@ const I18N = {
     "form.o1": "Competition invitation", "form.o2": "Seminar / training",
     "form.o3": "Media / interview", "form.o4": "Other",
     "form.send": "Send", "form.hint": "The message opens in your email application.",
+    "quote.text": "“Every decision is made according to the rules, without exception. The safety and dignity of athletes come first.”",
+    "quote.sign": "— The referee's commitment",
     "footer.role": "International Taekwondo Referee",
     "ph.year": "[Year]", "ph.comp": "[Tournament name]", "ph.place": "[City, Country] · [Year]",
     "ph.role": "[TO COMPLETE] Role: centre referee / judge / IVR."
