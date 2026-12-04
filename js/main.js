@@ -1,20 +1,41 @@
-// ===== Navigation : fond au scroll + menu mobile =====
+// ===== Navigation : ombre au scroll + tiroir mobile =====
 const nav = document.getElementById('nav');
 const toggle = document.getElementById('navToggle');
 const links = document.getElementById('navLinks');
+const overlay = document.getElementById('navOverlay');
+const closeBtn = document.getElementById('navClose');
 
-window.addEventListener('scroll', () => nav.classList.toggle('is-scrolled', window.scrollY > 40));
+window.addEventListener('scroll', () => nav.classList.toggle('is-scrolled', window.scrollY > 10));
 
-toggle.addEventListener('click', () => {
-  const open = links.classList.toggle('is-open');
+function setMenu(open) {
+  links.classList.toggle('is-open', open);
   nav.classList.toggle('menu-open', open);
+  document.body.classList.toggle('no-scroll', open);
+  overlay.hidden = !open;
   toggle.setAttribute('aria-expanded', open);
-});
-links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  links.classList.remove('is-open');
-  nav.classList.remove('menu-open');
-  toggle.setAttribute('aria-expanded', false);
-}));
+  if (open) closeBtn.focus();
+}
+toggle.addEventListener('click', () => setMenu(!links.classList.contains('is-open')));
+closeBtn.addEventListener('click', () => { setMenu(false); toggle.focus(); });
+overlay.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('is-open')) { setMenu(false); toggle.focus(); } });
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+// ===== Pages : une page visible à la fois, adresse #/page =====
+const pages = [...document.querySelectorAll('.page')];
+function showPage() {
+  const id = location.hash.replace(/^#\/?/, '') || 'accueil';
+  const target = pages.find(p => p.id === id) || pages[0];
+  pages.forEach(p => p.classList.toggle('is-active', p === target));
+  document.querySelectorAll('[data-page]').forEach(a => {
+    const current = a.dataset.page === target.id;
+    a.classList.toggle('is-current', current);
+    if (current) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
 
 // ===== Compteurs animés =====
 const counters = document.querySelectorAll('[data-count]');

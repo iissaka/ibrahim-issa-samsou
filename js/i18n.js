@@ -6,6 +6,14 @@
 const I18N = {
   fr: {
     "meta.title": "Ibrahim Issa Samsou — Arbitre International de Taekwondo",
+    "nav.home": "Accueil",
+    "home.eyebrow": "Découvrir", "home.title": "Explorer le site",
+    "home.d1": "Son parcours, ses valeurs et son engagement pour le taekwondo africain.",
+    "home.d2": "Les grandes étapes, du diplôme de maître d'armes aux Jeux Olympiques.",
+    "home.d3": "Les tournois internationaux, continentaux et nationaux arbitrés.",
+    "home.d4": "Licences, distinctions et responsabilités officielles.",
+    "home.d5": "Sur l'aire de combat et lors des événements officiels.",
+    "home.d6": "Invitation à arbitrer, séminaire, formation ou interview.",
     "nav.about": "À propos", "nav.career": "Parcours", "nav.comps": "Compétitions",
     "nav.quals": "Qualifications", "nav.gallery": "Galerie", "nav.contact": "Contact",
     "hero.eyebrow": "Arbitre International · World Taekwondo · Niger",
@@ -62,6 +70,14 @@ const I18N = {
 
   en: {
     "meta.title": "Ibrahim Issa Samsou — International Taekwondo Referee",
+    "nav.home": "Home",
+    "home.eyebrow": "Discover", "home.title": "Explore the site",
+    "home.d1": "His background, values and commitment to African taekwondo.",
+    "home.d2": "Key milestones, from fencing master diploma to the Olympic Games.",
+    "home.d3": "International, continental and national tournaments refereed.",
+    "home.d4": "Licences, distinctions and official roles.",
+    "home.d5": "On the field of play and at official events.",
+    "home.d6": "Refereeing invitation, seminar, training or interview.",
     "nav.about": "About", "nav.career": "Career", "nav.comps": "Competitions",
     "nav.quals": "Qualifications", "nav.gallery": "Gallery", "nav.contact": "Contact",
     "hero.eyebrow": "International Referee · World Taekwondo · Niger",
