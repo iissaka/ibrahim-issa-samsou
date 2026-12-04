@@ -1,6 +1,6 @@
 // =====================================================================
-//  TRADUCTIONS — Français (fr), English (en), العربية (ar), Hausa (ha)
-//  Pour modifier un texte : changez la valeur dans les 4 langues.
+//  TRADUCTIONS — Français (fr), English (en)
+//  Pour modifier un texte : changez la valeur dans les 2 langues.
 //  Les textes entre [ ] sont provisoires (À COMPLÉTER).
 // =====================================================================
 const I18N = {
@@ -108,112 +108,6 @@ const I18N = {
     "footer.role": "International Taekwondo Referee",
     "ph.year": "[Year]", "ph.comp": "[Tournament name]", "ph.place": "[City, Country] · [Year]",
     "ph.role": "[TO COMPLETE] Role: centre referee / judge / IVR."
-  },
-
-  ar: {
-    "meta.title": "إبراهيم عيسى سمسو — حكم دولي في التايكوندو",
-    "nav.about": "نبذة", "nav.career": "المسيرة", "nav.comps": "البطولات",
-    "nav.quals": "المؤهلات", "nav.gallery": "الصور", "nav.contact": "اتصل بي",
-    "hero.eyebrow": "حكم دولي · الاتحاد العالمي للتايكوندو · النيجر",
-    "hero.lead": "حكم في الألعاب الأولمبية باريس 2024. رئيس لجنة البارا تايكوندو في الاتحاد الإفريقي للتايكوندو.",
-    "hero.cta1": "اكتشف المسيرة", "hero.cta2": "تواصل معي",
-    "stats.s1": "حكم في الألعاب الأولمبية", "stats.s2": "رئيس لجنة البارا تايكوندو 2026–2028",
-    "stats.s3": "بطولة إفريقيا", "stats.s4": "لغات يتحدثها",
-    "about.eyebrow": "نبذة", "about.title": "في خدمة الرياضة<br>والرياضيين",
-    "about.p1": "من النيجر، إبراهيم عيسى سمسو حكم دولي في التايكوندو معتمد من الاتحاد العالمي للتايكوندو. قادته مسيرته إلى أعلى المستويات: الألعاب الأولمبية باريس 2024، حيث أدار النزالات على البساط الأولمبي.",
-    "about.p2": "وهو أستاذ مبارزة متخرج من المدرسة الدولية لأساتذة المبارزة (EIMA، دفعة 2015)، يجمع خبرة مزدوجة في رياضات القتال في خدمة تحكيم عادل وصارم.",
-    "about.p3": "ملتزم بتطوير التايكوندو في القارة، ويرأس منذ 2026 لجنة البارا تايكوندو في الاتحاد الإفريقي للتايكوندو (AFTU)، من أجل رياضة أكثر شمولاً.",
-    "about.v1t": "الحياد", "about.v1d": "كل قرار يُتخذ وفق القوانين دون استثناء.",
-    "about.v2t": "الدقة", "about.v2d": "إتقان أنظمة التسجيل الإلكتروني والتحكيم بالفيديو.",
-    "about.v3t": "الاحترام", "about.v3d": "سلامة الرياضيين وكرامتهم قبل كل شيء.",
-    "about.langs": "اللغات",
-    "career.eyebrow": "المسيرة", "career.title": "المحطات الكبرى",
-    "career.t1": "شهادة أستاذ مبارزة", "career.d1": "المدرسة الدولية لأساتذة المبارزة (EIMA)، تخصص المبارزة — دفعة 2015.",
-    "career.t2": "حكم دولي — الاتحاد العالمي للتايكوندو", "career.d2": "[يُستكمل] سنة الحصول على رخصة الحكم الدولي (IR).",
-    "career.t3": "اختياره «حكماً أولمبياً»", "career.d3": "المعسكر التدريبي المشترك للمدربين والحكام التابع للاتحاد العالمي للتايكوندو استعداداً لأولمبياد باريس 2024.",
-    "career.t4": "الألعاب الأولمبية باريس 2024", "career.d4": "حكم في منافسات التايكوندو الأولمبية ممثلاً للنيجر.",
-    "career.t5": "بطولة إفريقيا — باماكو", "career.d5": "أحد المسؤولين الرسميين في بطولة إفريقيا للتايكوندو، من 30 مايو إلى 2 يونيو 2026، قصر الرياضة سلاماتو مايغا.",
-    "career.t6": "رئيس لجنة البارا تايكوندو — AFTU", "career.d6": "على رأس لجنة البارا تايكوندو في الاتحاد الإفريقي للتايكوندو للولاية 2026–2028.",
-    "comps.eyebrow": "البطولات", "comps.title": "البطولات التي قام بتحكيمها",
-    "filter.all": "الكل", "filter.intl": "دولية", "filter.cont": "قارية", "filter.nat": "وطنية",
-    "tag.olympic": "الألعاب الأولمبية", "tag.intl": "دولية", "tag.cont": "قارية", "tag.nat": "وطنية",
-    "comp.c1t": "الألعاب الأولمبية باريس 2024", "comp.c1m": "باريس، فرنسا · 2024", "comp.c1d": "حكم في منافسات التايكوندو الأولمبية (Referee — NIG).",
-    "comp.c2t": "المعسكر الأولمبي للاتحاد العالمي للتايكوندو", "comp.c2d": "معسكر مشترك للمدربين والحكام استعداداً لباريس 2024 — اختير حكماً أولمبياً.",
-    "comp.c3t": "بطولة إفريقيا للتايكوندو", "comp.c3m": "باماكو، مالي · 30 مايو – 2 يونيو 2026", "comp.c3d": "مسؤول رسمي في البطولة.",
-    "quals.eyebrow": "المؤهلات", "quals.title": "الرخص والتكريمات",
-    "quals.t1": "حكم أولمبي", "quals.d1": "الألعاب الأولمبية باريس 2024.",
-    "quals.t2": "حكم دولي — الاتحاد العالمي للتايكوندو", "quals.d2": "رخصة دولية (IR). [يُستكمل: الفئة والسنة]",
-    "quals.t3": "رئيس لجنة البارا تايكوندو", "quals.d3": "الاتحاد الإفريقي للتايكوندو (AFTU)، ولاية 2026–2028.",
-    "quals.t4": "أستاذ مبارزة", "quals.d4": "شهادة المدرسة الدولية لأساتذة المبارزة (EIMA) — دفعة 2015.",
-    "quals.t5": "الحزام الأسود في التايكوندو", "quals.d5": "[يُستكمل] الدرجة (دان) وشهادة كوكيوون.",
-    "gallery.eyebrow": "الصور", "gallery.title": "على بساط القتال وخارجه",
-    "gal.c1": "حكم في أولمبياد باريس 2024", "gal.c2": "حكم أولمبي — معسكر الاتحاد العالمي لباريس 2024",
-    "gal.c3": "الحزام الأسود بألوان النيجر", "gal.c4": "المسؤولون — بطولة إفريقيا، باماكو 2026",
-    "gal.c5": "رئيس لجنة البارا تايكوندو AFTU", "gal.c6": "مع حكام دوليين",
-    "gal.c7": "يوم حكم التايكوندو",
-    "contact.eyebrow": "اتصل بي", "contact.title": "المنظمون، الاتحادات، وسائل الإعلام",
-    "contact.lead": "لدعوة إلى التحكيم، أو ندوة، أو تدريب، أو مقابلة.",
-    "contact.city": "النيجر", "contact.fb": "صفحة فيسبوك",
-    "form.name": "الاسم", "form.email": "البريد الإلكتروني", "form.subject": "الموضوع", "form.message": "الرسالة",
-    "form.o1": "دعوة إلى بطولة", "form.o2": "ندوة / تدريب",
-    "form.o3": "إعلام / مقابلة", "form.o4": "أخرى",
-    "form.send": "إرسال", "form.hint": "ستُفتح الرسالة في برنامج البريد الإلكتروني لديك.",
-    "footer.role": "حكم دولي في التايكوندو",
-    "ph.year": "[السنة]", "ph.comp": "[اسم البطولة]", "ph.place": "[المدينة، البلد] · [السنة]",
-    "ph.role": "[يُستكمل] الدور: حكم وسط / حكم جانبي / الفيديو."
-  },
-
-  ha: {
-    "meta.title": "Ibrahim Issa Samsou — Alkalin Wasan Taekwondo na Duniya",
-    "nav.about": "Game da shi", "nav.career": "Tarihin aiki", "nav.comps": "Gasanni",
-    "nav.quals": "Cancanta", "nav.gallery": "Hotuna", "nav.contact": "Tuntuɓa",
-    "hero.eyebrow": "Alkalin Wasa na Duniya · World Taekwondo · Nijar",
-    "hero.lead": "Alkalin wasa a Wasannin Olympics na Paris 2024. Shugaban Kwamitin Para-Taekwondo na Ƙungiyar Taekwondo ta Afirka.",
-    "hero.cta1": "Duba tarihin aiki", "hero.cta2": "Tuntuɓe ni",
-    "stats.s1": "Alkalin wasa a Wasannin Olympics", "stats.s2": "Shugaban Kwamitin Para-Taekwondo 2026–2028",
-    "stats.s3": "Gasar Cin Kofin Afirka", "stats.s4": "Harsunan da yake magana",
-    "about.eyebrow": "Game da shi", "about.title": "Hidima ga wasanni<br>da 'yan wasa",
-    "about.p1": "Ɗan asalin Nijar, Ibrahim Issa Samsou alkalin wasan taekwondo ne na duniya ƙarƙashin World Taekwondo. Ƙwazonsa ya kai shi matakin ƙoli: Wasannin Olympics na Paris 2024, inda ya yi alkalanci a filin fafatawa na Olympics.",
-    "about.p2": "Shi ma malamin wasan takobi ne da ya kammala karatu a Makarantar Ƙasa da Ƙasa ta Malaman Wasan Takobi (EIMA, ajin 2015). Yana da ƙwarewa biyu a wasannin faɗa, domin alkalanci mai adalci da tsari.",
-    "about.p3": "Mai himma wajen bunƙasa taekwondo a nahiyar Afirka, tun 2026 yake shugabantar Kwamitin Para-Taekwondo na Ƙungiyar Taekwondo ta Afirka (AFTU), domin wasa da zai haɗa kowa.",
-    "about.v1t": "Rashin son kai", "about.v1d": "Kowace shawara ana yanke ta bisa doka, ba tare da togiya ba.",
-    "about.v2t": "Daidaito", "about.v2d": "Ƙwarewa kan na'urorin lantarki da alkalanci ta bidiyo.",
-    "about.v3t": "Girmamawa", "about.v3d": "Tsaro da mutuncin 'yan wasa sun fi komai.",
-    "about.langs": "Harsuna",
-    "career.eyebrow": "Tarihin aiki", "career.title": "Manyan matakai",
-    "career.t1": "Takardar shaidar malamin wasan takobi", "career.d1": "Makarantar Ƙasa da Ƙasa ta Malaman Wasan Takobi (EIMA) — ajin 2015.",
-    "career.t2": "Alkalin Wasa na Duniya — World Taekwondo", "career.d2": "[ZA A CIKA] Shekarar samun lasisin alkalin wasa na duniya (IR).",
-    "career.t3": "An zaɓe shi «Olympic Referee»", "career.d3": "Sansanin horo na haɗin gwiwa tsakanin masu horarwa da alkalai na World Taekwondo, don shirin Wasannin Olympics na Paris 2024.",
-    "career.t4": "Wasannin Olympics na Paris 2024", "career.d4": "Alkalin wasa a gasar taekwondo ta Olympics, yana wakiltar Nijar.",
-    "career.t5": "Gasar Cin Kofin Afirka — Bamako", "career.d5": "Jami'i a Gasar Cin Kofin Afirka ta Taekwondo, daga 30 ga Mayu zuwa 2 ga Yuni 2026, Palais des Sports Salamatou Maïga.",
-    "career.t6": "Shugaban Kwamitin Para-Taekwondo — AFTU", "career.d6": "Shugaban Kwamitin Para-Taekwondo na Ƙungiyar Taekwondo ta Afirka, wa'adin 2026–2028.",
-    "comps.eyebrow": "Gasanni", "comps.title": "Gasannin da ya yi alkalanci",
-    "filter.all": "Duka", "filter.intl": "Na duniya", "filter.cont": "Na nahiya", "filter.nat": "Na ƙasa",
-    "tag.olympic": "Wasannin Olympics", "tag.intl": "Na duniya", "tag.cont": "Na nahiya", "tag.nat": "Na ƙasa",
-    "comp.c1t": "Wasannin Olympics na Paris 2024", "comp.c1m": "Paris, Faransa · 2024", "comp.c1d": "Alkalin wasa a gasar taekwondo ta Olympics (Referee — NIG).",
-    "comp.c2t": "Sansanin shirin Olympics na World Taekwondo", "comp.c2d": "Sansanin haɗin gwiwa na masu horarwa da alkalai don Paris 2024 — an zaɓe shi alkalin wasa na Olympics.",
-    "comp.c3t": "Gasar Cin Kofin Afirka ta Taekwondo", "comp.c3m": "Bamako, Mali · 30 ga Mayu – 2 ga Yuni 2026", "comp.c3d": "Jami'in gasar.",
-    "quals.eyebrow": "Cancanta", "quals.title": "Lasisi da karramawa",
-    "quals.t1": "Alkalin Wasa na Olympics", "quals.d1": "Wasannin Olympics na Paris 2024.",
-    "quals.t2": "Alkalin Wasa na Duniya — World Taekwondo", "quals.d2": "Lasisin duniya (IR). [ZA A CIKA: mataki da shekara]",
-    "quals.t3": "Shugaba — Kwamitin Para-Taekwondo", "quals.d3": "Ƙungiyar Taekwondo ta Afirka (AFTU), wa'adin 2026–2028.",
-    "quals.t4": "Malamin wasan takobi", "quals.d4": "Takardar shaida ta Makarantar Ƙasa da Ƙasa ta Malaman Wasan Takobi (EIMA) — ajin 2015.",
-    "quals.t5": "Bel baƙi na taekwondo", "quals.d5": "[ZA A CIKA] Matsayi (Dan) da takardar shaidar Kukkiwon.",
-    "gallery.eyebrow": "Hotuna", "gallery.title": "A filin fafatawa da wajensa",
-    "gal.c1": "Alkalin wasa a Olympics na Paris 2024", "gal.c2": "Alkalin wasa na Olympics — sansanin WT Paris 2024",
-    "gal.c3": "Bel baƙi, cikin launukan Nijar", "gal.c4": "Jami'ai — Gasar Afirka, Bamako 2026",
-    "gal.c5": "Shugaban Kwamitin Para-Taekwondo AFTU", "gal.c6": "Tare da alkalan wasa na duniya",
-    "gal.c7": "Ranar Alkalan Wasan Taekwondo",
-    "contact.eyebrow": "Tuntuɓa", "contact.title": "Masu shirya gasa, hukumomi, kafofin watsa labarai",
-    "contact.lead": "Don gayyatar alkalanci, taro, horo ko hira.",
-    "contact.city": "Nijar", "contact.fb": "Shafin Facebook",
-    "form.name": "Suna", "form.email": "Imel", "form.subject": "Batu", "form.message": "Saƙo",
-    "form.o1": "Gayyatar gasa", "form.o2": "Taro / horo",
-    "form.o3": "Kafofin watsa labarai / hira", "form.o4": "Wani abu",
-    "form.send": "Aika", "form.hint": "Saƙon zai buɗe a manhajar imel ɗinku.",
-    "footer.role": "Alkalin Wasan Taekwondo na Duniya",
-    "ph.year": "[Shekara]", "ph.comp": "[Sunan gasa]", "ph.place": "[Gari, Ƙasa] · [Shekara]",
-    "ph.role": "[ZA A CIKA] Matsayi: babban alkali / alkali / IVR."
   }
 };
 
@@ -221,7 +115,6 @@ function setLanguage(lang) {
   if (!I18N[lang]) lang = 'fr';
   const t = I18N[lang];
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.title = t['meta.title'];
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const v = t[el.dataset.i18n]; if (v !== undefined) el.textContent = v;

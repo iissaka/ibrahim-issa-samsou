@@ -27,7 +27,6 @@ a { color: inherit; }
 h1, h2, h3 { font-family: var(--font-title); line-height: 1.1; font-weight: 700; color: var(--navy); }
 h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 500; text-transform: none; margin-bottom: 2.5rem; }
 h3 { font-size: 1.25rem; }
-[dir="rtl"] h2, [dir="rtl"] h3 { line-height: 1.4; }
 .eyebrow { color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 3px; font-size: .8rem; margin-bottom: .75rem; }
 
 /* ===== Boutons ===== */
@@ -202,7 +201,6 @@ h3 { font-size: 1.25rem; }
   background: none; border: 0; color: var(--navy); cursor: pointer;
   font: 600 .75rem var(--font-body); padding: .35rem .6rem; border-radius: 2px;
 }
-.lang button[lang="ar"] { font-family: "Noto Kufi Arabic", sans-serif; }
 .lang button:hover { background: var(--cream-2); }
 .lang button.is-active { background: var(--navy); color: var(--cream); }
 
@@ -210,27 +208,7 @@ h3 { font-size: 1.25rem; }
 .langs { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.75rem; }
 .langs__label { font: 500 1rem var(--font-title); margin-inline-end: .5rem; }
 .chip { padding: .35rem .9rem; border-radius: 2px; border: 1px solid var(--rule); font-size: .85rem; font-weight: 500; }
-.chip[lang="ar"] { font-family: "Noto Kufi Arabic", sans-serif; }
 
-/* ===== Arabe : lecture de droite à gauche ===== */
-[dir="rtl"] body, [dir="rtl"] .btn, [dir="rtl"] .filter,
-[dir="rtl"] .eyebrow, [dir="rtl"] .langs__label, [dir="rtl"] .timeline__year,
-[dir="rtl"] .form input, [dir="rtl"] .form select, [dir="rtl"] .form textarea, [dir="rtl"] .nav__links a {
-  font-family: "Noto Kufi Arabic", "Inter", sans-serif;
-  letter-spacing: 0; /* l'espacement casse la liaison des lettres arabes */
-}
-/* Titres : Playfair d'abord (glyphes latins : noms, chiffres), puis Noto Kufi pour l'arabe (Playfair n'a pas de glyphes arabes) */
-[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .stat strong, [dir="rtl"] .nav__logo, [dir="rtl"] .badge-ir, [dir="rtl"] .values b {
-  font-family: "Playfair Display", "Noto Kufi Arabic", Georgia, serif; letter-spacing: 0;
-}
-[dir="rtl"] .stat span { font-family: "Noto Kufi Arabic", "Inter", sans-serif; letter-spacing: 0; }
-[dir="rtl"] .badge-ir small, [dir="rtl"] .lang button, [dir="rtl"] .chip { letter-spacing: 0; }
-[dir="rtl"] .timeline::before { left: auto; right: 4px; }
-[dir="rtl"] .timeline li { padding: 0 2.75rem 2.5rem 0; }
-[dir="rtl"] .timeline li::before { left: auto; right: 0; }
-[dir="rtl"] .badge-ir { left: auto; right: -48px; }
-[dir="rtl"] .hero__photo img { border-radius: 0 2px 2px 0; }
-[dir="rtl"] .card__tag { letter-spacing: 0; }
 /* Menu hamburger dès 1100px (la barre contient aussi le sélecteur de langue) */
 @media (max-width: 1100px) {
   .nav__toggle { display: block; }
@@ -257,17 +235,14 @@ h3 { font-size: 1.25rem; }
   .hero__text { order: 1; padding: 2rem 0 2.5rem; }
   .hero__photo { order: -1; margin-inline: var(--bleed); min-height: 0; height: min(125vw, 520px); }
   .hero__photo img { border-radius: 0; object-position: 72% 15%; }
-  [dir="rtl"] .hero__photo img { object-position: 72% 15%; }
   /* sceau en haut de la photo : le bas contient la légende TV incrustée */
   .badge-ir { top: 1rem; bottom: auto; left: 4%; }
-  [dir="rtl"] .badge-ir { left: 4%; right: auto; } /* la photo n'est pas miroir : le fond vide est à gauche */
 }
 
 /* ===== Contenu réel : photos, temps forts, légendes ===== */
 .about__photo { position: relative; margin-top: 1.5rem; width: 100%; max-width: 340px; }
 .about__photo::after { content: ""; position: absolute; inset: 0; transform: translate(12px, 12px); border: 1px solid var(--gold); border-radius: 2px; }
 .about__img { position: relative; z-index: 1; width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; border-radius: 2px; }
-[dir="rtl"] .about__photo::after { transform: translate(-12px, 12px); }
 
 .card--featured { background: var(--navy); color: var(--cream); border-color: var(--navy); }
 .card--featured h3 { color: var(--cream); }
