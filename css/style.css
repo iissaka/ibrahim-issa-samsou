@@ -1,11 +1,12 @@
-/* ===== Style officiel : bordeaux / blanc ===== */
+/* ===== Style : bordeaux profond / blanc / or (inspiré de mg.ne) ===== */
 :root {
   --cream: #ffffff;
   --cream-2: #ffffff;
-  --navy: #6d1a2b;   /* bordeaux */
-  --navy-2: #561320; /* bordeaux foncé */
-  --gold: #9b1b30;   /* bordeaux vif : accents sur blanc */
-  --gold-light: #9b1b30; /* tout est sur fond blanc : même bordeaux vif que --gold */
+  --navy: #700000;   /* bordeaux profond : titres, haut de page */
+  --navy-2: #560000; /* bordeaux plus sombre : survols */
+  --gold: #8a6a12;   /* or foncé : petits textes dorés sur fond blanc (5:1) */
+  --gold-light: #d4af37; /* or champagne : boutons et accents sur bordeaux */
+  --gold-pale: #e8cc73;  /* or clair : texte en italique sur bordeaux */
   --text: #1f1a1c;
   --muted: #5f5a5c;
   --rule: #e8e1e2;
@@ -32,7 +33,7 @@ h3 { font-size: 1.25rem; }
 /* ===== Boutons ===== */
 .btn {
   display: inline-block; padding: .9rem 1.6rem; background: var(--navy); color: var(--cream);
-  border: 1.5px solid var(--navy); border-radius: 0; text-decoration: none;
+  border: 1.5px solid var(--navy); border-radius: 8px; text-decoration: none;
   cursor: pointer; font: 600 .95rem var(--font-body); transition: background .2s, color .2s, border-color .2s;
 }
 .btn:hover { background: var(--navy-2); border-color: var(--navy-2); }
@@ -40,39 +41,46 @@ h3 { font-size: 1.25rem; }
 .btn--ghost { background: transparent; color: var(--navy); border-color: var(--navy); }
 .btn--ghost:hover { background: var(--navy); color: var(--cream); }
 .btn--small { padding: .5rem 1.2rem; }
+.btn--gold { background: var(--gold-light); border-color: var(--gold-light); color: var(--navy); font-weight: 700; }
+.btn--gold:hover { background: var(--gold-pale); border-color: var(--gold-pale); color: var(--navy); }
+.btn--light { background: transparent; border-color: rgba(255,255,255,.85); color: #fff; }
+.btn--light:hover { background: #fff; color: var(--navy); border-color: #fff; }
 
 /* ===== Navigation ===== */
-.nav { position: fixed; inset: 0 0 auto; z-index: 50; border-bottom: 1px solid transparent; transition: background .3s, border-color .3s; }
-.nav.is-scrolled { background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom-color: var(--rule); }
+.nav { position: fixed; inset: 0 0 auto; z-index: 50; background: #fff; border-bottom: 1px solid var(--rule); transition: box-shadow .3s; }
+.nav.is-scrolled { box-shadow: 0 4px 20px rgba(112,0,0,.08); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); }
 .nav__logo { display: flex; align-items: center; gap: 6px; color: var(--navy); text-decoration: none; font: 700 1.4rem var(--font-title); letter-spacing: 1px; }
 .dot { width: 12px; height: 12px; border-radius: 50%; }
 .dot--red { background: var(--red); } .dot--blue { background: var(--blue); margin-inline-end: 6px; }
 .nav__links { display: flex; align-items: center; gap: 1.75rem; }
 .nav__links a { color: var(--navy); text-decoration: none; font-size: .95rem; font-weight: 500; }
-.nav__links a:not(.btn):hover { color: var(--gold); }
-.nav__links a.btn { color: var(--cream); }
+.nav__links a:not(.btn) { padding-block: .3rem; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+.nav__links a:not(.btn):hover { color: var(--gold); border-bottom-color: var(--gold-light); }
+.nav__links a.btn { color: var(--navy); }
 .nav__toggle { display: none; background: none; border: 0; cursor: pointer; padding: 8px; }
 .nav__toggle span { display: block; width: 26px; height: 2px; background: var(--navy); margin: 6px 0; transition: .3s; }
 
 .nav__logo:focus-visible, .nav__links a:focus-visible, .nav__toggle:focus-visible, .lang button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
 /* ===== Hero ===== */
-.hero { position: relative; min-height: 100vh; display: flex; align-items: stretch; background: var(--cream); color: var(--text); overflow: hidden; padding-top: var(--nav-h); }
-.hero__inner { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
-.hero__text { padding: 3rem 0; }
-.hero h1 { font-size: clamp(3rem, 5vw, 5.5rem); color: var(--navy); }
-.hero__lead { font-size: 1.15rem; max-width: 34rem; margin: 1.5rem 0 2rem; color: var(--muted); }
+.hero { position: relative; min-height: 92vh; display: flex; align-items: center; background: var(--navy); color: #fff; overflow: hidden; padding: calc(var(--nav-h) + 4rem) 0 4rem; }
+/* halo doré très discret, comme sur la référence */
+.hero::before { content: ""; position: absolute; top: -20%; right: -10%; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.10), transparent 65%); pointer-events: none; }
+.hero__inner { position: relative; display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: center; }
+.hero__badge { display: inline-block; color: var(--gold-light); border: 1px solid rgba(212,175,55,.45); background: rgba(212,175,55,.08); border-radius: 999px; padding: .45rem 1.3rem; font-size: .72rem; letter-spacing: .22em; margin-bottom: 1.75rem; }
+.hero h1 { font-size: clamp(2.8rem, 5.6vw, 5rem); font-weight: 900; color: #fff; letter-spacing: -.5px; }
+.hero__tagline { margin-top: 1.5rem; padding-inline-start: 1.1rem; border-inline-start: 2px solid rgba(212,175,55,.6); font: italic 400 clamp(1.3rem, 2.2vw, 1.9rem)/1.3 var(--font-title); color: var(--gold-pale); }
+.hero__lead { font-size: 1.15rem; max-width: 36rem; margin: 1.5rem 0 2.5rem; color: rgba(255,255,255,.8); line-height: 1.75; }
 .hero__cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+.hero__cta .btn { padding: 1rem 2.2rem; font-size: 1rem; }
 /* photo pleine hauteur, collée au bord droit de l'écran */
-.hero__photo { position: relative; align-self: stretch; margin-inline-end: var(--bleed); min-height: 560px; }
-.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; border-radius: 2px 0 0 2px; }
-.badge-ir {
-  position: absolute; bottom: 12%; left: -48px; background: #fff; color: var(--navy);
-  border-radius: 2px; border-top: 3px solid var(--gold); padding: 1.1rem 1.5rem; display: flex; align-items: center; gap: .9rem;
-  font: 700 2.2rem var(--font-title); box-shadow: 0 18px 40px rgba(109,26,43,.18);
-}
-.badge-ir small { font: 600 .75rem/1.3 var(--font-body); text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+/* portrait encadré : coins arrondis, filet doré, légende en bas */
+.hero__portrait { position: relative; justify-self: end; width: 100%; max-width: 440px; aspect-ratio: 4/5; border-radius: 16px; overflow: hidden; border: 2px solid rgba(212,175,55,.5); box-shadow: 0 30px 60px rgba(0,0,0,.35); background: var(--navy-2); }
+.hero__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 74% 12%; }
+.hero__portrait figcaption { position: absolute; inset: auto 0 0 0; padding: 1rem 1rem 1.1rem; text-align: center; background: var(--navy-2); border-top: 1px solid rgba(212,175,55,.35); }
+.hero__portrait strong { display: block; font: 500 1.05rem var(--font-title); letter-spacing: 1.5px; color: #fff; }
+.hero__portrait span { display: block; margin-top: .2rem; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-light); }
 
 /* ===== Chiffres ===== */
 .stats { background: var(--cream-2); color: var(--navy); padding: 2.5rem 0; border-block: 1px solid var(--rule); }
@@ -108,7 +116,7 @@ h3 { font-size: 1.25rem; }
 
 /* ===== Compétitions ===== */
 .filters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 2rem; }
-.filter { padding: .55rem 1.2rem; border-radius: 0; border: 1px solid var(--muted); background: transparent; color: var(--navy); cursor: pointer; font: 500 .9rem var(--font-body); transition: background .2s, color .2s, border-color .2s; }
+.filter { padding: .55rem 1.2rem; border-radius: 8px; border: 1px solid var(--muted); background: transparent; color: var(--navy); cursor: pointer; font: 500 .9rem var(--font-body); transition: background .2s, color .2s, border-color .2s; }
 .filter:hover { border-color: var(--navy); }
 .filter.is-active { background: var(--navy); color: var(--cream); border-color: var(--navy); }
 .filter:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
@@ -215,21 +223,20 @@ h3 { font-size: 1.25rem; }
     background: #fff; border-bottom: 1px solid var(--rule); transform: translateY(-120%); transition: transform .35s;
   }
   .nav__links a { color: var(--navy); }
-  .nav__links a.btn { color: var(--cream); }
+  .nav__links a.btn { color: var(--navy); }
   .nav__links.is-open { transform: none; }
   .nav.menu-open { background: var(--cream); border-bottom-color: var(--rule); }
   .nav__links a:focus-visible, .nav__links .lang button:focus-visible { outline-color: var(--gold-light); }
 }
 
-/* hero empilé dès 1024px : photo au-dessus du texte, pleine largeur */
+/* hero empilé dès 1024px : texte centré, portrait en dessous */
 @media (max-width: 1024px) {
-  .hero { min-height: 0; }
-  .hero__inner { grid-template-columns: 1fr; gap: 0; }
-  .hero__text { order: 1; padding: 2rem 0 2.5rem; }
-  .hero__photo { order: -1; margin-inline: var(--bleed); min-height: 0; height: min(125vw, 520px); }
-  .hero__photo img { border-radius: 0; object-position: 72% 15%; }
-  /* sceau en haut de la photo : le bas contient la légende TV incrustée */
-  .badge-ir { top: 1rem; bottom: auto; left: 4%; }
+  .hero { min-height: 0; padding: calc(var(--nav-h) + 3rem) 0 3.5rem; }
+  .hero__inner { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
+  .hero__tagline { display: inline-block; text-align: start; }
+  .hero__lead { margin-inline: auto; }
+  .hero__cta { justify-content: center; }
+  .hero__portrait { justify-self: center; max-width: 360px; }
 }
 
 /* ===== Contenu réel : photos, temps forts, légendes ===== */
@@ -246,7 +253,7 @@ h3 { font-size: 1.25rem; }
 @media (max-width: 480px) {
   .stats__grid { grid-template-columns: 1fr; }
   .stat, .stat:nth-child(odd) { border-inline-start: 0; }
-  .badge-ir { padding: .6rem .8rem; font-size: 1.4rem; gap: .6rem; }
-  .badge-ir small { font-size: .65rem; }
+  .hero__badge { letter-spacing: .12em; font-size: .65rem; }
+  .hero__cta .btn { width: 100%; text-align: center; }
   .form { padding: 1.25rem; }
 }
