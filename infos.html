@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Informations à compléter — Site d'Ibrahim Issa Samsou</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .infos-head { background: var(--nuit); color: #fff; padding: 3.5rem 0 3rem; border-bottom: 3px solid var(--accent); }
+    .infos-head h1 { font: 900 clamp(2rem, 5vw, 3.2rem)/1.1 var(--font-title); color: #fff; margin-bottom: 1rem; }
+    .infos-head p { max-width: 44rem; color: rgba(255,255,255,.82); }
+    .infos-head .btn { margin-top: 1.5rem; }
+    .infos { padding: 3rem 0 5rem; }
+    .infos form { max-width: 760px; }
+    .block { border: 1px solid var(--rule); border-radius: 16px; padding: 1.75rem 1.5rem; margin-bottom: 1.5rem; }
+    .block h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: .35rem; }
+    .block > p { color: var(--muted); font-size: .92rem; margin-bottom: 1.25rem; }
+    .field { display: grid; gap: .35rem; margin-bottom: 1.1rem; }
+    .field label { font-weight: 600; font-size: .92rem; color: var(--nuit); }
+    .field small { color: var(--muted); font-size: .8rem; }
+    .field input, .field textarea, .field select { width: 100%; padding: .8rem .9rem; border: 1px solid #8f8789; border-radius: 8px; font: inherit; font-size: 1rem; color: var(--text); background: #fff; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
+    .field textarea { min-height: 110px; resize: vertical; }
+    .check { display: flex; gap: .6rem; align-items: flex-start; margin-bottom: .9rem; font-size: .95rem; }
+    .check input { margin-top: .3rem; width: 18px; height: 18px; accent-color: var(--accent); }
+    .now { display: inline-block; font-size: .78rem; color: var(--muted); background: #f6f4f4; border-radius: 6px; padding: .15rem .5rem; }
+    .send { position: sticky; bottom: 0; background: #fff; border-top: 1px solid var(--rule); padding: 1rem 0; margin-top: 1rem; display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+    .send .btn { font-size: 1rem; padding: 1rem 1.6rem; }
+    .btn--wa { background: #1f8f4e; border-color: #1f8f4e; color: #fff; }
+    .btn--wa:hover { background: #17713d; border-color: #17713d; }
+    .send__note { font-size: .82rem; color: var(--muted); flex-basis: 100%; }
+    .copied { color: #1f8f4e; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header class="infos-head">
+    <div class="container">
+      <p class="eyebrow" style="color: var(--rose)">Site d'Ibrahim Issa Samsou</p>
+      <h1>Informations à compléter</h1>
+      <p>Merci de prendre quelques minutes pour compléter ces informations. Remplissez ce que vous savez : tous les champs sont facultatifs. À la fin, appuyez sur « Envoyer par WhatsApp » : vos réponses partiront directement au créateur du site.</p>
+      <a class="btn btn--light" href="./" target="_blank" rel="noopener">Voir le site dans un nouvel onglet ↗</a>
+    </div>
+  </header>
+
+  <main class="infos">
+    <div class="container">
+      <form id="infosForm">
+
+        <section class="block">
+          <h2>1. Coordonnées affichées sur le site</h2>
+          <p>Elles apparaissent sur la page Contact. Le formulaire de contact du site enverra les messages à l'email indiqué ici.</p>
+          <div class="field"><label for="email">Adresse email professionnelle</label><small>Actuellement : <span class="now">contact@exemple.com</span> (exemple)</small><input id="email" name="Email" type="email" placeholder="ex. prenom.nom@gmail.com"></div>
+          <div class="field"><label for="tel">Numéro de téléphone / WhatsApp</label><small>Actuellement : <span class="now">+227 .. .. .. ..</span> (exemple)</small><input id="tel" name="Téléphone" type="tel" placeholder="+227 …"></div>
+          <div class="field"><label for="ville">Ville à afficher</label><small>Actuellement : <span class="now">Niger</span></small><input id="ville" name="Ville" placeholder="ex. Niamey, Niger"></div>
+          <div class="field"><label for="social">Autres réseaux sociaux (Instagram, LinkedIn…)</label><small>La page Facebook est déjà en place.</small><input id="social" name="Autres réseaux" placeholder="liens"></div>
+        </section>
+
+        <section class="block">
+          <h2>2. Licence et grades</h2>
+          <p>Ces informations sont marquées « À COMPLÉTER » dans les pages Parcours et Qualifications.</p>
+          <div class="field"><label for="ir_annee">Année d'obtention de la licence d'arbitre international (IR)</label><input id="ir_annee" name="Année licence IR" inputmode="numeric" placeholder="ex. 2018"></div>
+          <div class="field"><label for="ir_classe">Classe actuelle de la licence IR</label><small>ex. Classe 1, Classe 2, Classe S…</small><input id="ir_classe" name="Classe licence IR"></div>
+          <div class="field"><label for="dan">Grade de ceinture noire (Dan)</label><input id="dan" name="Grade (Dan)" placeholder="ex. 5e Dan"></div>
+          <div class="field"><label for="kukkiwon">Certification Kukkiwon (numéro ou année)</label><input id="kukkiwon" name="Kukkiwon"></div>
+          <div class="field"><label for="autres_quals">Autres diplômes, licences ou distinctions à ajouter</label><textarea id="autres_quals" name="Autres qualifications" placeholder="une par ligne"></textarea></div>
+        </section>
+
+        <section class="block">
+          <h2>3. Compétitions arbitrées</h2>
+          <p>Le site présente pour l'instant : les JO de Paris 2024, le camp olympique World Taekwondo 2024 et les Championnats d'Afrique de Bamako 2026. Listez les autres compétitions, une par ligne, avec si possible : <b>nom, ville, pays, année, rôle</b> (arbitre central, juge, IVR…).</p>
+          <div class="field"><label for="comps_intl">Compétitions internationales</label><textarea id="comps_intl" name="Compétitions internationales" placeholder="ex. Grand Prix de Rome, Rome, Italie, 2023, arbitre central"></textarea></div>
+          <div class="field"><label for="comps_cont">Compétitions continentales (Afrique)</label><textarea id="comps_cont" name="Compétitions continentales"></textarea></div>
+          <div class="field"><label for="comps_nat">Compétitions nationales</label><textarea id="comps_nat" name="Compétitions nationales"></textarea></div>
+        </section>
+
+        <section class="block">
+          <h2>4. Vérification des textes</h2>
+          <p>Parcourez le site et signalez ce qui est inexact ou à reformuler.</p>
+          <label class="check"><input type="checkbox" name="Biographie correcte"> La biographie (page À propos) est correcte</label>
+          <label class="check"><input type="checkbox" name="Parcours correct"> Les dates du Parcours sont correctes</label>
+          <label class="check"><input type="checkbox" name="Langues correctes"> Les langues parlées (français, anglais, arabe, haoussa) sont correctes</label>
+          <label class="check"><input type="checkbox" name="Traduction anglaise OK"> La version anglaise (bouton EN) convient</label>
+          <div class="field"><label for="corrections">Corrections à apporter</label><textarea id="corrections" name="Corrections" placeholder="Page, phrase actuelle → phrase correcte"></textarea></div>
+          <div class="field"><label for="legende">Légende sous la photo d'accueil</label><small>Actuellement : <span class="now">Olympic Referee · Paris 2024</span></small>
+            <select id="legende" name="Légende photo d'accueil">
+              <option value="">Garder telle quelle</option>
+              <option>International Referee · World Taekwondo</option>
+              <option>Arbitre International · Niger</option>
+              <option>Autre (préciser dans les corrections)</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>5. Photos et compléments</h2>
+          <p>Les photos ne peuvent pas être envoyées depuis cette page : après l'envoi, ajoutez-les simplement dans la conversation WhatsApp, en qualité originale si possible.</p>
+          <label class="check"><input type="checkbox" name="A d'autres photos à envoyer"> J'ai d'autres photos à envoyer (compétitions, cérémonies, portrait officiel…)</label>
+          <label class="check"><input type="checkbox" name="A un logo"> J'ai un logo ou une signature à utiliser</label>
+          <div class="field"><label for="citation">Une phrase ou devise personnelle à mettre en avant (facultatif)</label><textarea id="citation" name="Citation personnelle" placeholder="ex. « L'arbitre est le gardien de l'équité. »"></textarea></div>
+          <div class="field"><label for="autre">Autres remarques ou souhaits</label><textarea id="autre" name="Autres remarques"></textarea></div>
+        </section>
+
+        <section class="block">
+          <h2>Vos coordonnées</h2>
+          <div class="field"><label for="nom">Votre nom</label><input id="nom" name="Envoyé par" placeholder="Prénom Nom"></div>
+        </section>
+
+        <div class="send">
+          <button type="submit" class="btn btn--wa">Envoyer par WhatsApp</button>
+          <button type="button" class="btn btn--ghost" id="copyBtn">Copier mes réponses</button>
+          <span id="copyMsg" class="copied" hidden>Réponses copiées ✓</span>
+          <p class="send__note">Si WhatsApp ne s'ouvre pas, utilisez « Copier mes réponses » puis collez-les dans un message au +227 90 50 43 70.</p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy" style="border:0;margin:0;padding:0">© <span id="year"></span> Sira Corporation</p>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP = '22790504370';
+    const form = document.getElementById('infosForm');
+
+    // Rassemble uniquement les champs remplis ou cochés
+    function buildMessage() {
+      const lines = ['*Informations pour le site d\'Ibrahim Issa Samsou*', ''];
+      form.querySelectorAll('section.block').forEach(sec => {
+        const items = [];
+        sec.querySelectorAll('input, textarea, select').forEach(el => {
+          if (el.type === 'checkbox') { if (el.checked) items.push('✓ ' + el.name); return; }
+          const v = el.value.trim();
+          if (v) items.push('• ' + el.name + ' : ' + (v.includes('\n') ? '\n' + v : v));
+        });
+        if (items.length) lines.push('*' + sec.querySelector('h2').textContent + '*', ...items, '');
+      });
+      return lines.length > 2 ? lines.join('\n') : '';
+    }
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const msg = buildMessage();
+      if (!msg) { alert('Remplissez au moins un champ avant d\'envoyer.'); return; }
+      window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      const msg = buildMessage();
+      if (!msg) { alert('Remplissez au moins un champ avant de copier.'); return; }
+      try { await navigator.clipboard.writeText(msg); }
+      catch (err) { const t = document.createElement('textarea'); t.value = msg; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+      const m = document.getElementById('copyMsg'); m.hidden = false; setTimeout(() => m.hidden = true, 3000);
+    });
+
+    // Sauvegarde automatique dans le navigateur : rien n'est perdu si la page se ferme
+    const KEY = 'infos-site-ibrahim';
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+      form.querySelectorAll('input, textarea, select').forEach(el => {
+        const k = el.id || el.name;
+        if (k in saved) { if (el.type === 'checkbox') el.checked = saved[k]; else el.value = saved[k]; }
+      });
+    } catch (e) {}
+    form.addEventListener('input', () => {
+      const data = {};
+      form.querySelectorAll('input, textarea, select').forEach(el => { data[el.id || el.name] = el.type === 'checkbox' ? el.checked : el.value; });
+      try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
