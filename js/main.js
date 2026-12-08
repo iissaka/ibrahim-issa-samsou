@@ -57,7 +57,7 @@ const countObserver = new IntersectionObserver(entries => {
 counters.forEach(c => countObserver.observe(c));
 
 // ===== Apparition des sections =====
-const revealTargets = document.querySelectorAll('.section h2, .card, .qual, .timeline li, .values li, .gallery__item, .form, .stat, .about__img');
+const revealTargets = document.querySelectorAll('.section h2, .card, .qual, .honours li, .timeline li, .values li, .gallery__item, .form, .stat, .about__img');
 revealTargets.forEach(el => el.classList.add('reveal'));
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(e => {
@@ -93,8 +93,7 @@ lightbox.addEventListener('click', e => { if (e.target !== lbImg) lightbox.hidde
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lightbox.hidden = true; });
 
 // ===== Formulaire de contact (ouvre la messagerie) =====
-// À COMPLÉTER : remplacez par l'adresse email réelle
-const CONTACT_EMAIL = 'contact@exemple.com';
+const CONTACT_EMAIL = 'ibrahimissasamsou@gmail.com';
 document.getElementById('contactForm').addEventListener('submit', e => {
   e.preventDefault();
   const d = new FormData(e.target);
