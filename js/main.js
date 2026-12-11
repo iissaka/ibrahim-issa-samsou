@@ -81,16 +81,26 @@ document.querySelectorAll('.filter').forEach(btn => {
 // ===== Lightbox galerie =====
 const lightbox = document.getElementById('lightbox');
 const lbImg = lightbox.querySelector('img');
-document.querySelectorAll('a.gallery__item').forEach(item => {
-  item.addEventListener('click', e => {
-    e.preventDefault();
-    lbImg.src = item.href;
-    lbImg.alt = item.querySelector('img')?.alt || '';
-    lightbox.hidden = false;
-  });
+const photos = [...document.querySelectorAll('a.gallery__item')];
+let current = 0;
+function showPhoto(i) {
+  current = (i + photos.length) % photos.length;
+  lbImg.src = photos[current].href;
+  lbImg.alt = photos[current].querySelector('img')?.alt || '';
+  lightbox.hidden = false;
+}
+photos.forEach((item, i) => item.addEventListener('click', e => { e.preventDefault(); showPhoto(i); }));
+lightbox.addEventListener('click', e => {
+  if (e.target.closest('.lightbox__prev')) showPhoto(current - 1);
+  else if (e.target.closest('.lightbox__next')) showPhoto(current + 1);
+  else if (e.target !== lbImg) lightbox.hidden = true;
 });
-lightbox.addEventListener('click', e => { if (e.target !== lbImg) lightbox.hidden = true; });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') lightbox.hidden = true; });
+document.addEventListener('keydown', e => {
+  if (lightbox.hidden) return;
+  if (e.key === 'Escape') lightbox.hidden = true;
+  else if (e.key === 'ArrowLeft') showPhoto(current - 1);
+  else if (e.key === 'ArrowRight') showPhoto(current + 1);
+});
 
 // ===== Formulaire de contact (ouvre la messagerie) =====
 const CONTACT_EMAIL = 'ibrahimissasamsou@gmail.com';
