@@ -23,6 +23,9 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+/* chiffres droits partout (la police des titres affiche sinon des chiffres « elzéviriens ») ;
+   !important car le raccourci font: des règles suivantes les remettrait par défaut */
+*, *::before, *::after { font-variant-numeric: lining-nums !important; }
 html { scroll-padding-top: 80px; }
 body { font-family: var(--font-body); color: var(--text); background: var(--cream); line-height: 1.65; }
 img { max-width: 100%; display: block; }
@@ -210,13 +213,39 @@ h3 { font-size: 1.25rem; }
 .form__hint { font-size: .75rem; color: var(--muted); }
 .form .btn { cursor: pointer; }
 
-.footer { background: var(--nuit); color: rgba(255,255,255,.7); padding: 3rem 0 2rem; font-size: .9rem; border-top: 3px solid var(--accent); }
-.footer__inner { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-.footer__brand { font: 700 1.3rem var(--font-title); color: #fff; letter-spacing: 1px; }
-.footer__brand small { display: block; margin-top: .3rem; font: 500 .72rem var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--rose); }
-.footer a { color: #fff; text-decoration: underline; text-decoration-color: var(--rose); text-underline-offset: 4px; }
+.footer { background: var(--nuit); color: rgba(255,255,255,.7); padding-top: 4.5rem; font-size: 1rem; border-top: 3px solid var(--accent); }
+.footer__grid { display: grid; grid-template-columns: 1.8fr .9fr 1fr 1.4fr; gap: 3rem; padding-bottom: 4rem; }
+.footer__id { display: flex; align-items: center; gap: 1.1rem; }
+.footer__name { white-space: nowrap; font: 700 1.2rem/1.2 var(--font-title); color: #fff; text-transform: uppercase; letter-spacing: .06em; }
+.footer__roles { display: grid; gap: .2rem; padding-inline-start: 1.1rem; border-inline-start: 1px solid rgba(255,255,255,.3); white-space: nowrap; font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.75); }
+.footer__text { margin-top: 1.4rem; max-width: 24rem; line-height: 1.7; }
+.footer__title { margin-bottom: 1.3rem; font: 800 1.05rem var(--font-body); letter-spacing: .04em; text-transform: uppercase; color: #fff; }
+.footer__links, .footer__contact { list-style: none; display: grid; gap: .95rem; }
+.footer a { color: rgba(255,255,255,.75); text-decoration: none; transition: color .2s; }
+.footer a:hover { color: #fff; }
 .footer a:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
-.footer__copy { width: 100%; padding-top: 1.5rem; margin-top: .5rem; border-top: 1px solid rgba(255,255,255,.12); font-size: .8rem; color: rgba(255,255,255,.55); }
+.footer__contact li { display: flex; align-items: flex-start; gap: .8rem; }
+.footer__contact .ico { width: 20px; height: 20px; margin-top: .15rem; color: #fff; }
+.footer__contact small { display: block; margin-top: .25rem; font-size: .88rem; color: rgba(255,255,255,.55); }
+.footer__live { align-items: center !important; margin-top: .4rem; }
+.footer__live a { color: #fff; font-weight: 700; }
+.footer__dot { flex: none; width: 12px; height: 12px; margin-inline: 4px; border-radius: 50%; background: #25d366; box-shadow: 0 0 0 4px rgba(37,211,102,.2); }
+.footer__bottom { border-top: 1px solid rgba(255,255,255,.12); }
+.footer__bottom-inner { display: flex; justify-content: space-between; align-items: center; gap: .5rem 2rem; flex-wrap: wrap; padding: 1.5rem 0; padding-inline-end: 80px; }
+.footer__motto { color: rgba(255,255,255,.75); }
+.footer__motto strong { color: #fff; font-style: italic; font-weight: 700; }
+.footer__legal { font-size: .8rem; color: rgba(255,255,255,.5); }
+@media (max-width: 1024px) { .footer__grid { grid-template-columns: 1fr 1fr; gap: 2.75rem; } .footer__about { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .footer__grid { grid-template-columns: 1fr; } .footer__bottom-inner { display: grid; justify-content: stretch; padding-inline-end: 0; padding-bottom: 6rem; } }
+
+/* ===== Bouton WhatsApp flottant ===== */
+.wa-float { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 40; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; box-shadow: 0 0 0 8px rgba(37,211,102,.18), 0 10px 25px rgba(0,0,0,.3); transition: transform .2s; }
+.wa-float svg { width: 32px; height: 32px; }
+.wa-float:hover { transform: scale(1.06); }
+.wa-float:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.wa-float::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366; animation: waPulse 2.2s ease-out infinite; }
+@keyframes waPulse { from { transform: scale(1); opacity: .7; } to { transform: scale(1.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .wa-float::after { animation: none; } .wa-float { transition: none; } }
 
 /* ===== Pages ===== */
 .page { display: none; }
@@ -235,8 +264,6 @@ h3 { font-size: 1.25rem; }
 .page-head__title { font: 900 clamp(2.4rem, 5vw, 4rem)/1.05 var(--font-title); color: #fff; }
 .page .section { border-top: 0; }
 
-/* ===== Menu du pied de page ===== */
-.footer__nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 
 
 /* ===== Animations d'apparition ===== */
