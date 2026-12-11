@@ -16,7 +16,7 @@ const I18N = {
     "stats.s2": "Championnats du Monde arbitrés",
     "stats.s3": "Titres de meilleur arbitre",
     "stats.s4": "Préside la commission Para-Taekwondo africaine",
-    "about.eyebrow": "À propos", "about.title": "Du Niger<br>aux Jeux Olympiques",
+    "about.title": "Du Niger<br>aux Jeux Olympiques",
     "about.p1": "Ibrahim Issa Samsou vit à Niamey. Il arbitre au niveau international depuis 2016 : cinq Championnats du Monde, plusieurs Grand Prix et, en 2024, les Jeux Olympiques de Paris. Aucun arbitre nigérien, tous sports confondus, n'y était allé avant lui.",
     "about.p2": "Ceinture noire 6e Dan, il est aussi maître d'armes, diplômé en escrime de l'École Internationale de Maîtres d'Armes (promotion 2015). Pour World Taekwondo, il intervient comme éducateur et comme délégué technique.",
     "about.p3": "Au Niger, il préside la Commission Centrale des Arbitres. Depuis 2026, il dirige aussi la commission Para-Taekwondo de l'Union Africaine de Taekwondo (AFTU).",
@@ -24,7 +24,7 @@ const I18N = {
     "about.v2t": "Précision", "about.v2d": "Il connaît par cœur le système de points électroniques et l'arbitrage vidéo.",
     "about.v3t": "Respect", "about.v3d": "La sécurité des athlètes passe avant tout le reste.",
     "about.langs": "Langues parlées",
-    "career.eyebrow": "Parcours", "career.title": "Les grandes étapes",
+    "career.title": "Les grandes étapes",
     "career.t1": "Maître d'armes", "career.d1": "Il sort diplômé en escrime de l'École Internationale de Maîtres d'Armes (EIMA).",
     "career.t2": "Licence d'arbitre international", "career.d2": "World Taekwondo lui délivre sa licence d'arbitre international (IR).",
     "career.t3": "Alger, puis Moscou", "career.d3": "Il arbitre aux Jeux Africains de la Jeunesse d'Alger, puis au Grand Prix de Moscou.",
@@ -35,7 +35,7 @@ const I18N = {
     "career.t8": "Wuxi, puis Luanda", "career.d8": "Championnats du Monde en Chine en octobre, puis titre de meilleur arbitre aux Jeux Africains de la Jeunesse de Luanda, en Angola, en décembre.",
     "career.t9": "Championnats d'Afrique à Bamako", "career.d9": "Officiel du 30 mai au 2 juin, au Palais des Sports Salamatou Maïga.",
     "career.t10": "Président de la commission Para-Taekwondo de l'AFTU", "career.d10": "Il dirige la commission de l'Union Africaine de Taekwondo de 2026 à 2028.",
-    "comps.eyebrow": "Compétitions", "comps.title": "Tournois arbitrés",
+    "comps.title": "Tournois arbitrés",
     "filter.all": "Toutes", "filter.intl": "Internationales", "filter.cont": "Continentales",
     "tag.olympic": "Jeux Olympiques", "tag.intl": "International", "tag.cont": "Continental",
     "comp.c1t": "Jeux Olympiques de Paris 2024", "comp.c1m": "Paris, France, 2024",
@@ -60,7 +60,7 @@ const I18N = {
     "comp.c10d": "Il a arbitré de nombreux Opens en Afrique, en Europe, en Asie et en Amérique.",
     "comp.c11t": "Camp olympique World Taekwondo", "comp.c11m": "2024",
     "comp.c11d": "Stage commun des arbitres et des entraîneurs avant Paris 2024, où il était convoqué comme arbitre olympique.",
-    "quals.eyebrow": "Qualifications", "quals.title": "Titres et licences",
+    "quals.title": "Titres et licences",
     "quals.t1": "Arbitre Olympique", "quals.d1": "Aux Jeux Olympiques de Paris 2024.",
     "quals.t2": "Arbitre International World Taekwondo", "quals.d2": "Licence IR de 3e classe, obtenue en 2016.",
     "quals.t3": "Éducateur World Taekwondo", "quals.d3": "Habilité à animer les formations de World Taekwondo.",
@@ -89,7 +89,7 @@ const I18N = {
     "hon.t7": "Meilleure performance mondiale Kyorugi", "hon.d7": "Dakar (Sénégal)",
     "hon.t8": "Médaille de bronze du mérite sportif", "hon.d8": "République du Niger",
     "hon.t9": "Tableau d'honneur", "hon.d9": "Fédération Nigérienne de Taekwondo",
-    "gallery.eyebrow": "Galerie", "gallery.title": "En images",
+    "gallery.title": "En images",
     "gal.c1": "Arbitre aux Jeux de Paris 2024", "gal.c2": "Arbitre olympique au camp World Taekwondo, avant Paris 2024",
     "gal.c3": "En dobok, avec le drapeau du Niger", "gal.c4": "Les officiels des Championnats d'Afrique, Bamako 2026",
     "gal.c5": "Président de la commission Para-Taekwondo de l'AFTU", "gal.c6": "Avec des arbitres internationaux",
@@ -112,7 +112,7 @@ const I18N = {
     "gal.dak.cert": "Remise des certificats à Dakar",
     "gal.dak.group": "Les arbitres des JOJ de Dakar",
     "gal.old.snow": "Entre arbitres internationaux, sous la neige",
-    "contact.eyebrow": "Contact", "contact.title": "Inviter Ibrahim Issa Samsou",
+    "contact.title": "Inviter Ibrahim Issa Samsou",
     "contact.lead": "Pour une compétition, une formation ou une interview, écrivez-lui par email ou remplissez ce formulaire.",
     "contact.city": "Niamey, Niger", "contact.fb": "Page Facebook",
     "form.name": "Nom", "form.email": "Email", "form.subject": "Objet", "form.message": "Message",
@@ -150,7 +150,7 @@ const I18N = {
     "stats.s2": "World Championships refereed",
     "stats.s3": "Best Referee awards",
     "stats.s4": "Chairs Africa's Para Taekwondo Committee",
-    "about.eyebrow": "About", "about.title": "From Niger<br>to the Olympic Games",
+    "about.title": "From Niger<br>to the Olympic Games",
     "about.p1": "Ibrahim Issa Samsou lives in Niamey. He has refereed internationally since 2016: five World Championships, several Grand Prix events and, in 2024, the Paris Olympic Games. No referee from Niger, in any sport, had been there before him.",
     "about.p2": "A 6th Dan black belt, he is also a fencing master, trained at the International School of Fencing Masters (class of 2015). For World Taekwondo, he works as an educator and as a technical delegate.",
     "about.p3": "In Niger, he chairs the Central Referee Committee. Since 2026, he has also led the Para Taekwondo Committee of the African Taekwondo Union (AFTU).",
@@ -158,7 +158,7 @@ const I18N = {
     "about.v2t": "Precision", "about.v2d": "He knows the electronic scoring system and video replay inside out.",
     "about.v3t": "Respect", "about.v3d": "Athletes' safety comes before everything else.",
     "about.langs": "Languages spoken",
-    "career.eyebrow": "Career", "career.title": "Key milestones",
+    "career.title": "Key milestones",
     "career.t1": "Fencing master", "career.d1": "He graduates in fencing from the International School of Fencing Masters (EIMA).",
     "career.t2": "International referee licence", "career.d2": "World Taekwondo grants him his International Referee (IR) licence.",
     "career.t3": "Algiers, then Moscow", "career.d3": "He referees at the African Youth Games in Algiers, then at the Moscow Grand Prix.",
@@ -169,7 +169,7 @@ const I18N = {
     "career.t8": "Wuxi, then Luanda", "career.d8": "World Championships in China in October, then Best Referee at the African Youth Games in Luanda, Angola, in December.",
     "career.t9": "African Championships in Bamako", "career.d9": "Official from 30 May to 2 June, at the Palais des Sports Salamatou Maïga.",
     "career.t10": "Chairman of the AFTU Para Taekwondo Committee", "career.d10": "He leads the African Taekwondo Union committee from 2026 to 2028.",
-    "comps.eyebrow": "Competitions", "comps.title": "Tournaments refereed",
+    "comps.title": "Tournaments refereed",
     "filter.all": "All", "filter.intl": "International", "filter.cont": "Continental",
     "tag.olympic": "Olympic Games", "tag.intl": "International", "tag.cont": "Continental",
     "comp.c1t": "Paris 2024 Olympic Games", "comp.c1m": "Paris, France, 2024",
@@ -194,7 +194,7 @@ const I18N = {
     "comp.c10d": "He has refereed many Opens in Africa, Europe, Asia and the Americas.",
     "comp.c11t": "World Taekwondo Olympic camp", "comp.c11m": "2024",
     "comp.c11d": "Joint referee and coach camp before Paris 2024, which he attended as an Olympic referee.",
-    "quals.eyebrow": "Qualifications", "quals.title": "Titles and licences",
+    "quals.title": "Titles and licences",
     "quals.t1": "Olympic Referee", "quals.d1": "At the Paris 2024 Olympic Games.",
     "quals.t2": "World Taekwondo International Referee", "quals.d2": "3rd class IR licence, granted in 2016.",
     "quals.t3": "World Taekwondo Educator", "quals.d3": "Certified to run World Taekwondo courses.",
@@ -223,7 +223,7 @@ const I18N = {
     "hon.t7": "Best world performance, Kyorugi", "hon.d7": "Dakar (Senegal)",
     "hon.t8": "Bronze medal for sporting merit", "hon.d8": "Republic of Niger",
     "hon.t9": "Roll of honour", "hon.d9": "Niger Taekwondo Federation",
-    "gallery.eyebrow": "Gallery", "gallery.title": "In pictures",
+    "gallery.title": "In pictures",
     "gal.c1": "Refereeing at the Paris 2024 Games", "gal.c2": "Olympic referee at the World Taekwondo camp, before Paris 2024",
     "gal.c3": "In his dobok, with the flag of Niger", "gal.c4": "The officials of the African Championships, Bamako 2026",
     "gal.c5": "Chairman of the AFTU Para Taekwondo Committee", "gal.c6": "With fellow international referees",
@@ -246,7 +246,7 @@ const I18N = {
     "gal.dak.cert": "Certificates handed out in Dakar",
     "gal.dak.group": "The referees of the Dakar Youth Olympic Games",
     "gal.old.snow": "With fellow international referees, in the snow",
-    "contact.eyebrow": "Contact", "contact.title": "Invite Ibrahim Issa Samsou",
+    "contact.title": "Invite Ibrahim Issa Samsou",
     "contact.lead": "For a competition, a course or an interview, email him or fill in this form.",
     "contact.city": "Niamey, Niger", "contact.fb": "Facebook page",
     "form.name": "Name", "form.email": "Email", "form.subject": "Subject", "form.message": "Message",
@@ -276,7 +276,10 @@ function setLanguage(lang) {
   if (!I18N[lang]) lang = 'fr';
   const t = I18N[lang];
   document.documentElement.lang = lang;
-  document.title = t['meta.title'];
+  // titre de l'onglet : nom de la page + nom du site (accueil : titre complet)
+  const PAGE_TITLE = { apropos: 'nav.about', parcours: 'nav.career', competitions: 'nav.comps', qualifications: 'nav.quals', galerie: 'nav.gallery', contact: 'nav.contact' };
+  const pageKey = PAGE_TITLE[document.body.dataset.page];
+  document.title = pageKey ? `${t[pageKey]} | Ibrahim Issa Samsou` : t['meta.title'];
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const v = t[el.dataset.i18n]; if (v !== undefined) el.textContent = v;
   });

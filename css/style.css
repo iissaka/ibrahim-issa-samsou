@@ -14,12 +14,9 @@
   --text: #1f1a1c;
   --muted: #5f5a5c;
   --rule: #e8e1e2;
-  --red: #d7263d;  /* points du logo uniquement */
-  --blue: #1b4fd8; /* points du logo uniquement */
   --font-title: "Playfair Display", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
   --nav-h: 72px;
-  --bleed: calc((min(1140px, 92vw) - 100vw) / 2); /* marge négative : photo jusqu'au bord de l'écran */
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,8 +42,6 @@ h3 { font-size: 1.25rem; }
 }
 .btn:hover { background: var(--navy-2); border-color: var(--navy-2); }
 .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.btn--ghost { background: transparent; color: var(--navy); border-color: var(--navy); }
-.btn--ghost:hover { background: var(--navy); color: var(--cream); }
 .btn--small { padding: .5rem 1.2rem; }
 .btn--accent { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
 .btn--accent:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
@@ -61,8 +56,6 @@ h3 { font-size: 1.25rem; }
 .nav__logo { display: flex; align-items: center; gap: .8rem; color: var(--nuit); text-decoration: none; }
 .nav__brand { font: 700 .95rem var(--font-title); letter-spacing: .12em; text-transform: uppercase; line-height: 1.2; }
 .nav__brand small { display: block; margin-top: .15rem; font: 500 .62rem var(--font-body); letter-spacing: .18em; color: var(--muted); }
-.dot { width: 12px; height: 12px; border-radius: 50%; }
-.dot--red { background: var(--red); } .dot--blue { background: var(--blue); margin-inline-end: 6px; }
 .nav__links { display: flex; align-items: center; gap: 1.6rem; }
 .nav__drawer-head, .nav__overlay { display: none; }
 .nav__links a { color: var(--navy); text-decoration: none; font-size: .95rem; font-weight: 500; }
@@ -248,10 +241,9 @@ h3 { font-size: 1.25rem; }
 @media (prefers-reduced-motion: reduce) { .wa-float::after { animation: none; } .wa-float { transition: none; } }
 
 /* ===== Pages ===== */
-.page { display: none; }
-.page.is-active { display: block; animation: pageIn .45s ease; }
+.page { animation: pageIn .45s ease; }
 @keyframes pageIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .page.is-active { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .page { animation: none; } }
 
 /* bandeau de titre en haut de chaque page */
 .page-head { position: relative; overflow: hidden; background: var(--nuit); color: #fff; padding: calc(var(--nav-h) + 3.5rem) 0 3rem; border-bottom: 3px solid var(--accent); }

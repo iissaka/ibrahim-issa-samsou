@@ -21,40 +21,17 @@ overlay.addEventListener('click', () => setMenu(false));
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('is-open')) { setMenu(false); toggle.focus(); } });
 links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
-// ===== Pages : une page visible à la fois, adresse #/page =====
-const pages = [...document.querySelectorAll('.page')];
-function showPage() {
-  const id = location.hash.replace(/^#\/?/, '') || 'accueil';
-  const target = pages.find(p => p.id === id) || pages[0];
-  pages.forEach(p => p.classList.toggle('is-active', p === target));
-  document.querySelectorAll('[data-page]').forEach(a => {
-    const current = a.dataset.page === target.id;
-    a.classList.toggle('is-current', current);
-    if (current) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-  });
-  window.scrollTo(0, 0);
-}
-window.addEventListener('hashchange', showPage);
-showPage();
+// ===== Anciens liens (site à une page, adresses #/page) : redirection vers la bonne page =====
+const OLD_LINKS = { accueil: 'index.html', apropos: 'a-propos.html', parcours: 'parcours.html', competitions: 'competitions.html',
+  qualifications: 'qualifications.html', galerie: 'galerie.html', contact: 'contact.html' };
+const oldLink = location.hash.match(/^#\/([a-z]+)$/);
+if (oldLink && OLD_LINKS[oldLink[1]]) location.replace(OLD_LINKS[oldLink[1]]);
 
-// ===== Compteurs animés =====
-const counters = document.querySelectorAll('[data-count]');
-const countObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const el = entry.target;
-    const target = +el.dataset.count;
-    const start = performance.now();
-    const step = now => {
-      const p = Math.min((now - start) / 1500, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-    countObserver.unobserve(el);
-  });
-}, { threshold: .5 });
-counters.forEach(c => countObserver.observe(c));
+// ===== Page en cours : lien du menu mis en évidence =====
+const currentPage = document.body.dataset.page;
+document.querySelectorAll('a[data-page]').forEach(a => {
+  if (a.dataset.page === currentPage) { a.classList.add('is-current'); a.setAttribute('aria-current', 'page'); }
+});
 
 // ===== Apparition des sections =====
 const revealTargets = document.querySelectorAll('.section h2, .card, .qual, .honours li, .timeline li, .values li, .gallery__item, .form, .stat, .about__img');
@@ -78,8 +55,9 @@ document.querySelectorAll('.filter').forEach(btn => {
   });
 });
 
-// ===== Lightbox galerie =====
+// ===== Lightbox (page Galerie uniquement) =====
 const lightbox = document.getElementById('lightbox');
+if (lightbox) {
 const lbImg = lightbox.querySelector('img');
 const photos = [...document.querySelectorAll('a.gallery__item')];
 let current = 0;
@@ -101,14 +79,15 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') showPhoto(current - 1);
   else if (e.key === 'ArrowRight') showPhoto(current + 1);
 });
+}
 
-// ===== Formulaire de contact (ouvre la messagerie) =====
+// ===== Formulaire de contact (page Contact uniquement, ouvre la messagerie) =====
 const CONTACT_EMAIL = 'ibrahimissasamsou@gmail.com';
-document.getElementById('contactForm').addEventListener('submit', e => {
+document.getElementById('contactForm')?.addEventListener('submit', e => {
   e.preventDefault();
   const d = new FormData(e.target);
-  const subject = encodeURIComponent(`[Site] ${d.get('objet')} — ${d.get('nom')}`);
-  const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('nom')} — ${d.get('email')}`);
+  const subject = encodeURIComponent(`[Site] ${d.get('objet')}, ${d.get('nom')}`);
+  const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('nom')}, ${d.get('email')}`);
   window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
 });
 
